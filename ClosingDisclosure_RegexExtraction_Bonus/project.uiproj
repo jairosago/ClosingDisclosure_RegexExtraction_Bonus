@@ -1,0 +1,6 @@
+{
+  "Name": "ClosingDisclosure_RegexExtraction_Bonus",
+  "ProjectType": "Process",
+  "Description": "This process uses Regex to extract tabular data from Section B of a Closing Disclosure PDF and displays the extracted results.",
+  "MainFile": "Main.xaml"
+}
